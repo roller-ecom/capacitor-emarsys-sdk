@@ -1,3 +1,13 @@
+## [3.0.0-beta.1](https://github.com/roller-ecom/capacitor-emarsys-sdk/compare/V2.1.0...V3.0.0-beta.1) (2026-12-03)
+
+### ⚠ BREAKING CHANGES
+
+* update to capacitor 9
+
+### Features
+
+* update to capacitor 9 ([ffff28e](https://github.com/roller-ecom/capacitor-emarsys-sdk/commit/ffff28ead6865dd807bf7d725369f1937b067b26))
+
 ## [2.1.0](https://github.com/roller-ecom/capacitor-emarsys-sdk/compare/V2.0.0...V2.1.0) (2026-11-27)
 
 ### Features
