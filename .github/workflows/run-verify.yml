@@ -16,7 +16,7 @@ permissions:
 jobs:
   run-verify:
     name: 'Run Verify'
-    runs-on: macos-latest
+    runs-on: xcode-27
 
     strategy:
       matrix:
